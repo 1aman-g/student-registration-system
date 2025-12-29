@@ -1,0 +1,48 @@
+# Compiled class files
+target/
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+bin/
+.metadata/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# NetBeans files
+nbproject/
+build/
+dist/
+
+# Log files
+*.log
+
+# Database files
+*.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Maven
+dependency-reduced-pom.xml
+mvnw
+mvnw.cmd
+.mvn/
